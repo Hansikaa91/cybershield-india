@@ -7,6 +7,8 @@
   single: () => Promise.resolve({ data: null, error: null }),
 };
 
+export const isSupabaseConfigured = false;
+
 export const supabase = {
   from: () => noopQuery,
   functions: {
